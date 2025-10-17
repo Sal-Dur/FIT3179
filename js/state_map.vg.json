@@ -4,7 +4,7 @@
   "width": 500,
   "height": 400,
   "data": {
-    "url": "data/aus_states.topojson",
+    "url": "js/aus_states.topojson",
     "format": { "type": "topojson", "feature": "austates" }
   },
   "transform": [

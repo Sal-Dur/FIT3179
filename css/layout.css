@@ -9,9 +9,9 @@ h1,h2{
 }
 
 #text_div {
-    padding: 10x;
+    padding: 20x;
 }
 
-#choropleth_map {
+#choropleth_map, #bar_chart {
   margin-top: 20px;
 }
